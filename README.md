@@ -33,4 +33,4 @@ Built as a stateful Python backend, `cod-agent` orchestrates multi-turn customer
 
 ## Access & Inquiries
 
-Full source code and benchmark artifacts are restricted to the private repository[cite: 10, 11]. For architecture walkthroughs or collaboration inquiries, reach out via [GitHub](https://github.com/wRawaan).
+Full source code and benchmark artifacts are restricted to the private repository. For architecture walkthroughs or collaboration inquiries, reach out via [GitHub](https://github.com/wRawaan).
