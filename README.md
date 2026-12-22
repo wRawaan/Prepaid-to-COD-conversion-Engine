@@ -1,6 +1,6 @@
 # COD Conversion Assistant (`cod-agent`)
 
-Backend for a WhatsApp assistant that answers order and product enquiries and negotiates Cash-on-Delivery (COD) to prepaid discount conversions, with human-in-the-loop shop approval for every discount
+Backend for a WhatsApp assistant that answers order and product enquiries and negotiates Cash-on-Delivery (COD) to prepaid discount conversions, with human-in-the-loop shop approval for every discount.
 
 > **Repository Status:** The source code, training scripts, evaluation datasets, and deployment manifests for `cod-agent` are kept in a **private repository** and are not published in this public overview. This README documents the architecture, features, and repository layout.
 
