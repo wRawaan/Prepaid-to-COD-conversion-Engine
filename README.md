@@ -33,6 +33,9 @@ Built as a stateful Python backend, `cod-agent` orchestrates multi-turn customer
 - `eval.py`, `eval_router.py`, `errors*.json` — Routing and end-to-end evaluation harnesses
 - `scripts/`, `tests/`, `exports/`, `docs/` — Operational scripts, test suite, dataset exports, and design notes
 
+## DEMO 
+https://wrawaan.github.io/CoDagent-live-demo/
+
 ## Access & Inquiries
 
 Full source code and benchmark artifacts are restricted to the private repository. For architecture walkthroughs or collaboration inquiries, reach out via [GitHub](https://github.com/wRawaan).
